@@ -1,3 +1,5 @@
+
+
 <div >
   <a href="#chinese">中文</a> | <a href="#english">English</a>
 </div>
@@ -57,6 +59,8 @@ LIVEBLOCKS_SECRET_KEY=
 ```
 
 4. 启动开发服务器
+
+在两个终端中分别运行:
 
 ```bash
 npm run dev
@@ -173,6 +177,8 @@ LIVEBLOCKS_SECRET_KEY=
 ```
 
 4. Start the development server
+
+Run the following in separate terminals:
 
 ```bash
 npm run dev
